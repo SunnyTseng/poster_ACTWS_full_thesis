@@ -1,33 +1,10 @@
-# Poster for the AOS conference in London, Ontario
+# Poster for the full PhD thesis
+
+## Purpose
+- Include in the thesis writing as graphic abstract
+- Use as a poster presentation in the ACTWS
 
 
-## Content
-
-### Title 
-
-Broad-scaled Bird Biodiversity Assessment with Autonomous Recording Units
-
-### Introduction
-
-Advances in the hardware and software had made broad-scaled acoustic monitoring of bird biodiversity possible. We deployed a broad-scaled project to investigate the advantages and challenges of using acoustic monitoring in bird biodiversity monitoring. 
-
-### Methods
-
--	Location: John Prince Research Forest in central British Columbia, Canada
--	Tool: Autonomous recording units (ARUs) with 66 units deployed in 3 years (2020, 2021, and 2022 summer). We used BirdNET as the sound classifier with human validation. 
-
-
-### Results
-
--	Systematical deploy of ~ 50 ARUs with ~2500 ARU days would be sufficient effort in surveying bird composition in the JPRF area, which is around 16,000 hectares in interior BC. 
--	There are 120 species detected in the JPRF area, with ARU detecting similar number of species (96) than human observers (93). 
--	ARUs is better at picking up rare but vocal species (i.e., crane, owls, woodpeckers). And worse for rare non-vocal species (i.e., collared dove, peregrine falcon), species not making sound frequently (i.e., bittern, ruffed grouse, calliope hummingbird), or far away from deployment sites (i.e., grebe, ducks).
--	Bird richness is higher in sites with lower canopy height, shorter distance to water, and older forest age (>80 yr).  
-
-
-### Conclusion
-
-ARUs, combined with advanced sound classifier, is an (time, cost, labor) efficient method to survey bird community in JPRF area, across broad spatiotemporal scale. Subsequent analysis can inform important forest features for bird biodiversity. 
 
 
 ## Poster design
@@ -47,7 +24,9 @@ I will be using these two platforms for designing:
 
 ## Product
 
-![Canva](./final_product/AOS%20poster.png)
+Download: [PDF in CMYK](./final_product/17_PhD%20thesis%20abstract_print.pdf) for printing, [PDF in RGB](./final_product/17_PhD%20thesis%20abstract_digital.pdf) for digital use, and [PNG](./final_product/17_PhD%20thesis%20abstract.png)
+
+![](./final_product/17_PhD%20thesis%20abstract.png)
 
 
 
@@ -55,11 +34,11 @@ I will be using these two platforms for designing:
 
 | Deliverable | Due | Review |
 | ----------- | ------------- | ------ |
-| Content and relevant info | Jul. 19 |  |
-| Draft of design | Jul. 20 | agree on the draft |
-| Visual design | Jul. 24 |  |
-| Text design | Jul. 26 | review of the product |
-| Send to print | Jul. 31 |  |
+| Content and relevant info | Jan. 23 |  |
+| Draft of design | Jan. 26 | agree on the draft |
+| Visual design | Jan. 30 |  |
+| Text design | Feb. 02 | review of the product |
+| Send to print | Feb. 07 |  |
 
 
 
