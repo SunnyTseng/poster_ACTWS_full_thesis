@@ -6,7 +6,6 @@
 
 
 
-
 ## Poster design
 
 Printing company:
@@ -25,6 +24,10 @@ I will be using these two platforms for designing:
 ## Product
 
 Download: [PDF in CMYK](./final_product/17_PhD%20thesis%20abstract_print.pdf) for printing, [PDF in RGB](./final_product/17_PhD%20thesis%20abstract_digital.pdf) for digital use, and [PNG](./final_product/17_PhD%20thesis%20abstract.png)
+
+
+Editable design on [Canva](https://www.canva.com/design/DAG_vAYtZrA/HcADCJy3tDAdGlh-YfKQRg/edit)
+
 
 ![](./final_product/17_PhD%20thesis%20abstract.png)
 
